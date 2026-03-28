@@ -5,7 +5,7 @@
 ![Puppeteer](https://img.shields.io/badge/Puppeteer-Scraping-00D8A2?style=flat-square&logo=puppeteer)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-blue?style=flat-square&logo=postgresql)
 
-A powerful, full-stack web scraping application built with Node.js. This project utilizes headless browser automation, HTML parsing, and advanced stealth techniques to bypass bot detection, along with a dedicated frontend interface for managing scraping tasks.
+Full-stack web scraping application built with Node.js. This project utilizes headless browser automation, HTML parsing, and advanced stealth techniques to bypass bot detection, along with a dedicated frontend interface for managing scraping tasks.
 
 ## Key Features
 
